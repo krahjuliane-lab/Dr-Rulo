@@ -1,0 +1,134 @@
+[
+  [
+    "Empirische Wissenschaft",
+    "Wodurch werden empirische Annahmen geprüft?",
+    [
+      "Systematische Beobachtungen",
+      "Persönliche Überzeugung allein",
+      "Mehrheitsentscheidungen"
+    ],
+    0,
+    "Empirische Forschung konfrontiert Annahmen mit beobachtbaren Sachverhalten."
+  ],
+  [
+    "Wissenschaftstheorie",
+    "Wie beurteilt Popper eine bisher nicht widerlegte Theorie?",
+    [
+      "Vorläufig bewährt",
+      "Endgültig bewiesen",
+      "Automatisch falsch"
+    ],
+    0,
+    "Eine Theorie bleibt grundsätzlich kritisch prüfbar."
+  ],
+  [
+    "Wissenschaftstheorie",
+    "Was ist Deduktion im Forschungsprozess?",
+    [
+      "Ableitung prüfbarer Hypothesen aus einer Theorie",
+      "Ableitung sicherer allgemeiner Gesetze aus Einzelfällen",
+      "Zufällige Gruppenzuteilung"
+    ],
+    0,
+    "Deduktiv werden aus allgemeinen Annahmen konkrete Folgerungen gewonnen."
+  ],
+  [
+    "Forschungsethik",
+    "Was ist bei möglichen Belastungen von Versuchspersonen wichtig?",
+    [
+      "Risiken möglichst gering halten",
+      "Risiken grundsätzlich verschweigen",
+      "Belastung maximieren"
+    ],
+    0,
+    "Die körperliche und psychische Unversehrtheit ist zu schützen."
+  ],
+  [
+    "Messen und Stichproben",
+    "Warum werden Indikatoren für latente Variablen benötigt?",
+    [
+      "Latente Variablen sind nicht direkt beobachtbar",
+      "Latente Variablen sind immer Zahlen",
+      "Indikatoren ersetzen jede Theorie"
+    ],
+    0,
+    "Beobachtbare Indikatoren ermöglichen die Erfassung nicht direkt beobachtbarer Merkmale."
+  ],
+  [
+    "Messen und Stichproben",
+    "Warum ist das Auswahlverfahren einer Stichprobe relevant?",
+    [
+      "Es beeinflusst die Qualität von Rückschlüssen auf die Population",
+      "Es garantiert immer Kausalität",
+      "Es macht Messungen überflüssig"
+    ],
+    0,
+    "Die Art der Auswahl beeinflusst die Aussagekraft von Stichprobenergebnissen."
+  ],
+  [
+    "Korrelative Designs",
+    "Was unterscheidet eine Längsschnitt- von einer Querschnittserhebung?",
+    [
+      "Mehrere Messzeitpunkte",
+      "Immer eine experimentelle Manipulation",
+      "Ausschließlich Interviews"
+    ],
+    0,
+    "Längsschnittstudien erheben Daten zu mehreren Zeitpunkten."
+  ],
+  [
+    "Korrelative Designs",
+    "Was kennzeichnet ein Panel?",
+    [
+      "Dieselben Personen werden mehrfach untersucht",
+      "Jedes Mal zwingend andere Personen",
+      "Nur eine Messung"
+    ],
+    0,
+    "Ein Panel verfolgt dieselben Untersuchungsteilnehmenden über mehrere Messzeitpunkte."
+  ],
+  [
+    "Qualitative Methoden",
+    "Welches Ziel steht im qualitativen Paradigma im Vordergrund?",
+    [
+      "Verstehende Interpretation psychologischer Phänomene",
+      "Ausschließlich Berechnung von Mittelwerten",
+      "Zwingend Randomisierung"
+    ],
+    0,
+    "Qualitative Forschung zielt auf interpretatives Verstehen."
+  ],
+  [
+    "Forschungsmethoden",
+    "Was ist eine unabhängige Variable?",
+    [
+      "Gemessenes Ergebnis",
+      "Systematisch variierte Bedingung",
+      "Messfehler"
+    ],
+    1,
+    "Die unabhängige Variable wird im Experiment systematisch variiert."
+  ],
+  [
+    "Forschungsmethoden",
+    "Was bedeutet Randomisierung?",
+    [
+      "Zufällige Zuweisung zu Bedingungen",
+      "Auswahl nach Leistung",
+      "Wiederholung der Messung"
+    ],
+    0,
+    "Zufällige Zuweisung reduziert systematische Gruppenunterschiede."
+  ],
+  [
+    "Forschungsmethoden",
+    "Was misst die abhängige Variable?",
+    [
+      "Die manipulierte Bedingung",
+      "Die Stichprobengröße",
+      "Das Ergebnis"
+    ],
+    2,
+    "Die abhängige Variable ist die gemessene Ergebnisgröße."
+  ]
+]

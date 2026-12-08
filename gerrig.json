@@ -1,0 +1,288 @@
+[
+  [
+    "Forschungsmethoden",
+    "Was ist eine unabhängige Variable?",
+    [
+      "Gemessenes Ergebnis",
+      "Systematisch variierte Bedingung",
+      "Messfehler"
+    ],
+    1,
+    "Die unabhängige Variable wird im Experiment systematisch variiert."
+  ],
+  [
+    "Forschungsmethoden",
+    "Was bedeutet Randomisierung?",
+    [
+      "Zufällige Zuweisung zu Bedingungen",
+      "Auswahl nach Leistung",
+      "Wiederholung der Messung"
+    ],
+    0,
+    "Zufällige Zuweisung reduziert systematische Gruppenunterschiede."
+  ],
+  [
+    "Forschungsmethoden",
+    "Was misst die abhängige Variable?",
+    [
+      "Die manipulierte Bedingung",
+      "Die Stichprobengröße",
+      "Das Ergebnis"
+    ],
+    2,
+    "Die abhängige Variable ist die gemessene Ergebnisgröße."
+  ],
+  [
+    "Wahrnehmung",
+    "Was ist Transduktion?",
+    [
+      "Umwandlung von Reizenergie in neuronale Signale",
+      "Abruf von Erinnerungen",
+      "Reizgewöhnung"
+    ],
+    0,
+    "Sinnesrezeptoren wandeln Reizenergie in neuronale Signale um."
+  ],
+  [
+    "Wahrnehmung",
+    "Was beeinflusst Top-down-Verarbeitung?",
+    [
+      "Nur Reizintensität",
+      "Vorwissen und Erwartungen",
+      "Nur Reflexe"
+    ],
+    1,
+    "Vorwissen und Erwartungen beeinflussen die Interpretation von Reizen."
+  ],
+  [
+    "Bewusstsein",
+    "In welcher Schlafphase sind lebhafte Träume besonders häufig?",
+    [
+      "N1",
+      "N2",
+      "REM"
+    ],
+    2,
+    "Lebhafte Träume sind im REM-Schlaf besonders häufig, aber nicht darauf beschränkt."
+  ],
+  [
+    "Bewusstsein",
+    "Was bedeutet Toleranz gegenüber einer Substanz?",
+    [
+      "Geringere Wirkung bei gleicher Dosis",
+      "Allergie",
+      "Stärkere Wirkung"
+    ],
+    0,
+    "Bei Toleranz nimmt die Wirkung einer gleichbleibenden Dosis ab."
+  ],
+  [
+    "Lernen",
+    "Wer untersuchte Modelllernen mit der Bobo-Puppe?",
+    [
+      "Pawlow",
+      "Bandura",
+      "Skinner"
+    ],
+    1,
+    "Bandura untersuchte Beobachtungslernen."
+  ],
+  [
+    "Lernen",
+    "Was ist negative Verstärkung?",
+    [
+      "Bestrafung",
+      "Ignorieren",
+      "Entfernen eines aversiven Reizes, wodurch Verhalten häufiger wird"
+    ],
+    2,
+    "Negative Verstärkung erhöht die Wahrscheinlichkeit eines Verhaltens."
+  ],
+  [
+    "Lernen",
+    "Was bedeutet Extinktion bei klassischer Konditionierung?",
+    [
+      "Abnahme der konditionierten Reaktion bei CS ohne US",
+      "Generalisierung",
+      "Bestrafung"
+    ],
+    0,
+    "Der konditionierte Reiz wird wiederholt ohne den unkonditionierten Reiz präsentiert."
+  ],
+  [
+    "Gedächtnis",
+    "Wo wird Faktenwissen langfristig gespeichert?",
+    [
+      "Episodisches Gedächtnis",
+      "Semantisches Gedächtnis",
+      "Sensorisches Gedächtnis"
+    ],
+    1,
+    "Das semantische Gedächtnis enthält allgemeines Wissen."
+  ],
+  [
+    "Gedächtnis",
+    "Was enthält das episodische Gedächtnis?",
+    [
+      "Motorische Fertigkeiten",
+      "Wortbedeutungen",
+      "Persönliche Erlebnisse"
+    ],
+    2,
+    "Das episodische Gedächtnis speichert persönlich erlebte Ereignisse."
+  ],
+  [
+    "Gedächtnis",
+    "Was bedeutet proaktive Interferenz?",
+    [
+      "Altes Wissen stört neues Lernen",
+      "Neues Wissen stört alte Erinnerungen",
+      "Erinnerungen werden genauer"
+    ],
+    0,
+    "Früher Gelerntes kann den Erwerb oder Abruf neuer Informationen beeinträchtigen."
+  ],
+  [
+    "Gedächtnis",
+    "Was leistet das Arbeitsgedächtnis?",
+    [
+      "Lebenslange Speicherung",
+      "Kurzfristiges Behalten und Verarbeiten",
+      "Steuerung aller Reflexe"
+    ],
+    1,
+    "Es ermöglicht vorübergehende Speicherung und aktive Verarbeitung."
+  ],
+  [
+    "Denken und Intelligenz",
+    "Was ist eine Heuristik?",
+    [
+      "Ein Reflex",
+      "Eine garantiert richtige Lösung",
+      "Eine vereinfachende Denkstrategie"
+    ],
+    2,
+    "Heuristiken erleichtern Entscheidungen, garantieren aber keine richtige Lösung."
+  ],
+  [
+    "Denken und Intelligenz",
+    "Was beschreibt fluide Intelligenz?",
+    [
+      "Lösen neuartiger Probleme",
+      "Erworbenes Faktenwissen",
+      "Autobiografische Erinnerung"
+    ],
+    0,
+    "Fluide Intelligenz umfasst schlussfolgerndes Denken bei neuen Problemen."
+  ],
+  [
+    "Denken und Intelligenz",
+    "Was beschreibt kristalline Intelligenz?",
+    [
+      "Reaktionszeit",
+      "Erworbenes Wissen und Fähigkeiten",
+      "Sinneswahrnehmung"
+    ],
+    1,
+    "Kristalline Intelligenz beruht auf erworbenem Wissen und Erfahrung."
+  ],
+  [
+    "Psychologie als Wissenschaft",
+    "Welches Ziel verfolgt eine Erklärung von Verhalten?",
+    [
+      "Ursachen und Bedingungen identifizieren",
+      "Nur Verhalten zählen",
+      "Ausschließlich Diagnosen vergeben"
+    ],
+    0,
+    "Erklärungen gehen über die bloße Beschreibung hinaus."
+  ],
+  [
+    "Biologische Grundlagen",
+    "Was geschieht an einer chemischen Synapse?",
+    [
+      "Botenstoffe übertragen Signale",
+      "DNA wird verdoppelt",
+      "Knochen wachsen"
+    ],
+    0,
+    "Neurotransmitter vermitteln die Signalübertragung."
+  ],
+  [
+    "Entwicklung",
+    "Was bedeutet Objektpermanenz?",
+    [
+      "Objekte existieren auch ohne aktuelle Wahrnehmung weiter",
+      "Objekte verändern nie ihre Form",
+      "Alle Erinnerungen bleiben erhalten"
+    ],
+    0,
+    "Objektpermanenz ist ein Konzept der kognitiven Entwicklung."
+  ],
+  [
+    "Emotion und Motivation",
+    "Was ist intrinsische Motivation?",
+    [
+      "Eine Tätigkeit um ihrer selbst willen ausführen",
+      "Nur wegen einer Geldprämie handeln",
+      "Eine Strafe vermeiden"
+    ],
+    0,
+    "Die Tätigkeit selbst ist motivierend."
+  ],
+  [
+    "Stress und Gesundheit",
+    "Was ist problemorientiertes Coping?",
+    [
+      "Die belastende Situation aktiv verändern",
+      "Jede Belastung leugnen",
+      "Nur Gefühle unterdrücken"
+    ],
+    0,
+    "Problemorientierte Bewältigung setzt an der Belastungsquelle an."
+  ],
+  [
+    "Persönlichkeit",
+    "Was bezeichnet ein Trait?",
+    [
+      "Eine relativ stabile Persönlichkeitseigenschaft",
+      "Eine momentane Stimmung",
+      "Eine einzelne Bewegung"
+    ],
+    0,
+    "Traits beschreiben relativ stabile Unterschiede zwischen Menschen."
+  ],
+  [
+    "Psychische Störungen",
+    "Was kennzeichnet eine Phobie?",
+    [
+      "Ausgeprägte Angst vor bestimmten Objekten oder Situationen",
+      "Generell gesteigerte Intelligenz",
+      "Verlust aller Erinnerungen"
+    ],
+    0,
+    "Phobien betreffen spezifische Angstauslöser."
+  ],
+  [
+    "Psychotherapie",
+    "Was ist ein Ziel kognitiver Therapie?",
+    [
+      "Problematische Denkmuster überprüfen",
+      "Erinnerungen vollständig löschen",
+      "Reflexe ausschalten"
+    ],
+    0,
+    "Kognitive Therapie arbeitet unter anderem an Bewertungen und Überzeugungen."
+  ],
+  [
+    "Sozialpsychologie",
+    "Was beschreibt Konformität?",
+    [
+      "Anpassung an Gruppennormen",
+      "Unabhängigkeit von jedem sozialen Einfluss",
+      "Eine Gedächtnisstörung"
+    ],
+    0,
+    "Konformität bezeichnet die Anpassung an soziale Erwartungen."
+  ]
+]
